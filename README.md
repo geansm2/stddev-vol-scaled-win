@@ -12,9 +12,7 @@ Indicador de níveis estatísticos de suporte e resistência para o mini
   **abertura do dia**, rotuladas com o tier sigma de cada uma:
   ±0,236 · ±0,382 · ±0,618 · ±0,764 · ±1,118 · ±1,272 · ±1,414 ·
   ±1,618 · ±2,118 · ±2,414 · ±2,618 · ±3,118 · ±3,414 · ±3,618.
-- Setas de **recusa/reclaim** apenas nos tiers entre `InpMinTier`
-  (1,272) e `InpMaxTier` (1,618): o preço rompe o nível e o candle
-  fecha de volta, marcando falha de continuidade.
+- Sem setas: apenas a grade de niveis rotulada
 
 ## Como calcula os níveis
 
@@ -36,8 +34,6 @@ volatilidade realizada, não de desenho manual.
 | Input | Padrão | Significado |
 |---|---|---|
 | `InpLookbackDays` | 200 | Dias para o semi-RMS |
-| `InpMinTier` | 1,272 | Tier mínimo para seta de recusa |
-| `InpMaxTier` | 1,618 | Tier máximo para seta (acima disso é cauda) |
 | `InpShowLevels` | true | Exibe as linhas de nível |
 
 ## Leitura prática
