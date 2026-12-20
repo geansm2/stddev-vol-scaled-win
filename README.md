@@ -19,7 +19,7 @@ Indicador de níveis estatísticos de suporte e resistência para o mini
 1. Para cada um dos últimos `InpLookbackDays` dias (padrão: **200**),
    mede a excursão logarítmica da abertura até a máxima e da abertura
    até a mínima.
-2. Calcula o **semi-RMS assimétrico**: um sigma para cima (excursões
+2. Calcula o **semi-RMS assimétrico**: um sigma(desvio padrão) para cima (excursões
    de alta) e outro para baixo (excursões de baixa). A assimetria
    importa: no WIN, quedas tendem a excursionar mais que altas.
 3. Cada nível é `abertura × exp(tier × sigma)`, com o sigma do lado
